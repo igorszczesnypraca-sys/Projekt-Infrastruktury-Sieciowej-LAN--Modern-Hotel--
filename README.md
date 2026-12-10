@@ -1,22 +1,45 @@
-# 🏨 "Modern Hotel" LAN design
+# 🏨 Sieć LAN „Modern Hotel” / "Modern Hotel" LAN design
+
+🇵🇱 Polski · [🇬🇧 English version below](#-english-version)
+
+Projekt i konfiguracja skalowalnej sieci hotelowej w **Cisco Packet Tracer**.
+
+<!-- TODO: dodaj zrzut ekranu schematu sieci z Packet Tracera, np. docs/topologia.png -->
+
+### Zakres
+
+- **Podział na VLAN-y**, który oddziela ruch i zwiększa bezpieczeństwo
+- Plan adresacji IP
+- Konfiguracja **przełączników i routerów brzegowych**
+- Podstawowe zasady bezpieczeństwa sieci
+
+<!-- TODO: dodaj tabelę z VLAN-ami i ich zakresami adresów -->
+
+### Technologie
+
+`Cisco Packet Tracer` · `Routing & Switching` · `VLAN`
+
+### Jak otworzyć
+
+Otwórz plik `Projekt i implementacja sieci LAN dla Modern Hotel.pkt` w Cisco Packet Tracer.
+
+---
+
+## 🇬🇧 English version
 
 Design and configuration of a scalable hotel network in **Cisco Packet Tracer**.
 
-<!-- TODO: add a screenshot of the network diagram from Packet Tracer, e.g. docs/topology.png -->
-
-## Scope
+### Scope
 
 - **VLAN segmentation** to keep traffic separate and secure
 - IP addressing plan
 - Configuration of **switches and edge routers**
 - Basic network security policies
 
-<!-- TODO: add a table with the VLANs and their address ranges -->
-
-## Tech stack
+### Tech stack
 
 `Cisco Packet Tracer` · `Routing & Switching` · `VLAN`
 
-## How to open
+### How to open
 
 Open `Projekt i implementacja sieci LAN dla Modern Hotel.pkt` in Cisco Packet Tracer.
